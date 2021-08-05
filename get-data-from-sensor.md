@@ -41,9 +41,9 @@
 * 	 </sensor>
 
 
- - this publishes the range data from the sensor to the ros2 topic /ray/range (cmd: `ros2 topic list`)
- - to print data to screen: ros2 topic echo /ray/range
- -visualize in rviz2: 
+ - this publishes the range data from the sensor to the ros2 topic /ray/range (`ros2 topic list`)
+ - to print data to screen: `ros2 topic echo /ray/range`
+ - visualize in rviz2: 
 	- run `ros2 run tf2_ros static_transform_publisher 0 0 0 0 0 0 map <frame_name (eg. ray_link)>` 
 	  (changes fixed frame in rviz2 to <frame_name>)
         - start rviz2 (`rviz2`)
