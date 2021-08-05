@@ -22,9 +22,6 @@
 - for this example you would add the following lines of code:
 
 	<sensor type="ray" name="sensor">
-	...
-	some sensor related stuff
-	...
 	   <plugin name="my_ray_sensor_plugin" filename="libgazebo_ros_ray_sensor.so">
 	      <ros>
 		<!-- Configure namespace and remap to publish to /ray/range -->
