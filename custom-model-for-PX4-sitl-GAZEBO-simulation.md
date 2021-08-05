@@ -1,4 +1,5 @@
    1 Create a folder under Tools/sitl_gazebo/models for your model, let’s call it iris_clone2
+***
    2 Create the following files under Tools/sitl_gazebo/models/my_model: model.config and iris_clone2.sdf (these can be
      based off the iris or solo models in Tools/sitl_gazebo/models)
    3 Create an airframe file under ROMFS/px4fmu_common/init.d-posix/airframes (Yet again, this can be based off the iris
