@@ -21,7 +21,7 @@
 
 - for this example you would add the following lines of code:
 
-   <sensor type="ray" name="sensor">
+  1 <sensor type="ray" name="sensor">
 	...
 	some sensor realted stuff
 	...
