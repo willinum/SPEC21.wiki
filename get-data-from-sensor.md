@@ -20,7 +20,7 @@
                    Default: "infrared".
 
 - for this example you would add the following lines of code:
-
+`
 	<sensor type="ray" name="sensor">
 	   <plugin name="my_ray_sensor_plugin" filename="libgazebo_ros_ray_sensor.so">
 	      <ros>
@@ -33,10 +33,10 @@
 	      <!-- Clip intensity values so all are above 100, optional -->
 	      <min_intensity>100.0</min_intensity>
 	      <!-- Frame id for header of output, defaults to sensor's parent link name -->
-	       <frame_name>ray_link</frame_name>   <!-- -->
+	       <frame_name>ray_link</frame_name>  
 	 </plugin> 
 	 </sensor>
-	
+`
 
  - this publishes the range data from the sensor to the ros2 topic /ray/range (cmd: `ros2 topic list`)
  - to print data to screen: ros2 topic echo /ray/range
