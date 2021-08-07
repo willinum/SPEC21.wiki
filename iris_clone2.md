@@ -1,3 +1,0 @@
-It consists of ...
-
-the Velodyne Sensor is added at the end.
