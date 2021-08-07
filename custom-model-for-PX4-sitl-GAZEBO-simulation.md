@@ -16,3 +16,9 @@
 
    6. start gazebo siumlation with the custom model with: make px4_sitl gazebo_iris_clone or 
      make px4_sitl_rtps gazebo_iris_clone2
+
+EXAMPLE: iris_clone2
+
+This drone is very similar to the original iris drone which is provided by PX4. The difference can be seen by comparing the .sdf files of both drones. The most important chang is the addition of a laser sensor.
+
+For this the following lines of code have been added at the end of the .sdf file:
