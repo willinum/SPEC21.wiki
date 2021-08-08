@@ -50,6 +50,7 @@
  	- in bottom left corner of rviz2 interface select 'add' and choose according type eg. Range
 	- click in column besides topic and select desired topic
 
-![rviz2](https://github.com/willinum/SPEC21/blob/main/wiki_images/rviz2Demo.png
+![rviz2](https://github.com/willinum/SPEC21/blob/main/wiki_images/rviz2Demo.png)
 
-![rviz2and Drone](https://github.com/willinum/SPEC21/blob/main/wiki_images/rviz2PlusDrone.png
+![rviz2 and Drone](https://github.com/willinum/SPEC21/blob/main/wiki_images/rviz2PlusDrone.png)
+
