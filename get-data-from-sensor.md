@@ -1,4 +1,4 @@
-- add plugin to your sensor in your sensor.sdf file eg.: for a 'ray' sensor add 'libgazebo_ros_ray_sensor.so' from the [gazebo_ros_pkgs](https://github.com/ros-simulation/gazebo_ros_pkgs) package. make sure to select the fitting branch (eg branch foxy if you use ros2 foxy)
+- add plugin to your sensor in your sensors .sdf file eg.: for a 'ray' sensor add 'libgazebo_ros_ray_sensor.so' from the [gazebo_ros_pkgs](https://github.com/ros-simulation/gazebo_ros_pkgs) package. make sure to select the fitting branch (eg branch foxy if you use ros2 foxy)
 
 - the following parameters can be tweaked:
 
@@ -19,7 +19,7 @@
                    Can be either "infrared" or "ultrasonic".
                    Default: "infrared".
 
-- for this example you would add the following lines of code:
+- for this example you would add the following lines of code to your .sdf file[(like this)](https://github.com/willinum/SPEC21/blob/main/velodyne_hdl32/model.sdf):
 
 
  	   <sensor type="ray" name="sensor">
@@ -43,14 +43,17 @@
 
 
  - this publishes the range data from the sensor to the ros2 topic /ray/range (`ros2 topic list`)
- - to print data to screen input folowing into terminal: `ros2 topic echo /ray/range`
+ - to print data to screen input following into terminal: `ros2 topic echo /ray/range`
  - visualize in rviz2: 
  	- run in terminal `ros2 run tf2_ros static_transform_publisher 0 0 0 0 0 0 map <frame_name (eg. ray_link)>` (changes fixed frame in rviz2 to eg. ray_link)
     - start rviz2 via terminal command (`rviz2`)
- 	- in bottom left corner of rviz2 interface select 'add' and choose according type eg. Range
-	- click in column besides topic and select desired topic
-
+ 	    - 1 change fixed frame to your frame_name
+ 	    - 2 in bottom left corner of rviz2 interface select 'add' and choose according type eg. Range
+	    - 3 click in column besides topic and select desired topic
 ![rviz2](https://github.com/willinum/SPEC21/blob/main/wiki_images/rviz2Demo.png)
+
+
+In the picture below you can see the simulation with the iris_clone2 drone running in gazebo and the visualization of the range data of the sensor in rviz2
 
 ![rviz2 and Drone](https://github.com/willinum/SPEC21/blob/main/wiki_images/rviz2PlusDrone.png)
 
