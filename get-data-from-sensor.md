@@ -50,4 +50,3 @@
  	- in bottom left corner of rviz2 interface select 'add' and choose according type eg. Range
 	- click in column besides topic and select desired topic
 
-ADD Pic
