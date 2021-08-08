@@ -4,4 +4,4 @@ The drone in this project uses a PX4 mini flight computer. The company provides 
 [PX4 with ROS2](https://docs.px4.io/master/en/ros/ros2_comm.html)
 
 After setup a range of different vehicles are provided for use in simulations. 
-For this course the iris drone is used. To not mess up the original model a copy is made and called [iris_clone2](https://github.com/willinum/SPECK21/wiki/iris_clone2)
+For this course the iris drone is used. To not mess up the original model a copy is made and called [iris_clone2](https://github.com/willinum/SPEC21/tree/main/custom%20Model/iris_clone2)
