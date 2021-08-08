@@ -23,4 +23,21 @@ EXAMPLE: iris_clone2
 
 This drone is very similar to the original iris drone which is provided by PX4. The difference can be seen by comparing the .sdf files of both drones. The most important change is the addition of a laser sensor.
 
-For this the following lines of code have been added at the end of the .sdf file:
+For this the following lines of code have been added at the end of the .sdf file ([like this](https://github.com/willinum/SPEC21/blob/main/custom%20Model/iris_clone2/iris_clone2.sdf):
+
+    <model name='velodyne_hdl-32'>  
+       <include>
+           <uri>model://velodyne_hdl32</uri>
+           <pose>0 0 0.0 0 0 0</pose>
+       </include>
+    </model>  
+     <joint name='velo_joint' type='fixed'>
+      	<parent>base_link</parent>
+      	<child>velodyne_hdl-32::base</child>
+      	<pose>0 0 0 0 0 0</pose>
+    </joint>              
+  </model>
+
+First you add the sensor as model, inside you specify the sensor model you want to add (it has to be in the .gazebo/models folder under the same name you specify here) and the position of the sensor model in regard to the superior model (here the iris drone). 
+
+Then you add a joint (basically a connection) between your sensor model and the superior model. Here it is a fixed connection from the base_link of the iris drone to the base of the sensor model
