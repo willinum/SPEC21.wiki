@@ -19,8 +19,8 @@
 
 EXAMPLE: iris_clone2
 
-This drone is very similar to the original iris drone which is provided by PX4. The difference can be seen by comparing the .sdf files of both drones. The most important change is the addition of a laser sensor.
-
 ![iris_clone2](https://github.com/willinum/SPEC21/blob/main/wiki_images/Iris_clone2.jpg)
+
+This drone is very similar to the original iris drone which is provided by PX4. The difference can be seen by comparing the .sdf files of both drones. The most important change is the addition of a laser sensor.
 
 For this the following lines of code have been added at the end of the .sdf file:
